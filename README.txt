@@ -3,7 +3,7 @@ Hello Fortnite
 
 A mod for Hello Neighbor (Steam, the 2017 game): Fortnite-style building in the Neighbor's house. Build walls, floors,
 ramps and cones on a grid, edit them, harvest the house for materials, and fight the Neighbor with a pickaxe, an
-assault rifle and a rocket launcher.
+assault rifle, Rocket Launcher, Pistol, shotgun, and sniper.
 
 - Building: press B and a blue preview snaps to the grid where you aim. Walls, floors, ramps and cones in wood, brick
   or metal. Pieces fly together board by board and grow stronger while they build; hold the mouse for turbo building.
@@ -55,6 +55,10 @@ F4            third person / first person
 F5            unlimited materials and ammo on / off (on at the start)
 F7            remove every piece you built
 F8            the whole mod on / off (back to the normal game)
+U             Set spawn point (interferes with greenhousem13 console commands)
+O            Ultra Hardcore toggle On/Off
+J            Zero build toggle on/off
+T            Throw Pufferfish (1.5 second cooldown)
 The rest are the game's own keys (E use, item slots, ...). While building or with a weapon out, the game's own item
 keys are paused.
 
