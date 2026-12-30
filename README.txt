@@ -1,6 +1,7 @@
 Hello Fortnite
 ==============
 
+
 A mod for Hello Neighbor (Steam, the 2017 game): Fortnite-style building in the Neighbor's house. Build walls, floors,
 ramps and cones on a grid, edit them, harvest the house for materials, and fight the Neighbor with a pickaxe, an
 assault rifle, Rocket Launcher, Pistol, shotgun, and sniper.
@@ -80,3 +81,7 @@ third-party software in this package is listed in THIRD-PARTY-NOTICES.txt. Built
 This is an unofficial fan mod, free of charge, and is not affiliated with or endorsed by Epic Games, tinyBuild or
 Dynamic Pixels. No files of Fortnite are used: the building is rebuilt from scratch with the mod's own code and art.
 Fortnite is a trademark of Epic Games; Hello Neighbor belongs to tinyBuild / Dynamic Pixels.
+
+
+
+For more info, watch this video: https://youtu.be/joEfDxTpenc
